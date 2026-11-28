@@ -20,6 +20,17 @@ public class BancoDados {
     private static int proxIdCliente = 1;
     private static int proxIdProduto = 1;
     private static int proxIdVenda = 1;
+    
+    
+    static {
+        incluirCliente("Ana Silva", 25);
+        incluirCliente("Carlos Souza", 32);
+
+        incluirProduto("Mouse Gamer", 150.00, 10);
+        incluirProduto("Teclado Mecânico", 320.00, 5);
+        incluirProduto("Monitor 24\"", 899.90, 3);
+        incluirProduto("Headset USB", 210.00, 8);
+    }
 
     // CRUD CLIENTE 
     public static void incluirCliente(String nome, int idade) {
