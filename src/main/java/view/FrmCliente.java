@@ -220,11 +220,7 @@ public class FrmCliente extends javax.swing.JFrame {
     }//GEN-LAST:event_btnPesquisarActionPerformed
 
     private void btnIncluirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIncluirActionPerformed
-        if (!txtId.getText().trim().isEmpty()) {
-            JOptionPane.showMessageDialog(this, "O ID é gerado automaticamente! Deixe o campo ID vazio para incluir.");
-            txtId.setText("");
-            return;
-        }
+
         String nome = txtNome.getText();
         int idade = Integer.parseInt(txtIdade.getText());
         
